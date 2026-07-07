@@ -5,7 +5,7 @@ import { useState, useRef, useEffect } from 'react'
 // ═══════════════════════════════════════════════
 const CONFIG = {
   // 단체 이름 (상단에 표시)
-  orgName: '단체 이름',
+  orgName: 'Jeju CCC',
 
   // 첫 인사 메시지
   welcomeMessage:
@@ -92,7 +92,7 @@ export default function App() {
         <div className="header-accent" />
         <div className="header-text">
           <h1>{CONFIG.orgName}</h1>
-          <p>무엇이든 물어보세요</p>
+          <p>여기에 간략한 지구소개넣고</p>
         </div>
       </header>
 
